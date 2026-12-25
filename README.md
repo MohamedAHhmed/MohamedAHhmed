@@ -41,7 +41,7 @@ B.Sc. in Computer Science and Artificial Intelligence, Helwan University (2025).
 
 **AI and machine learning**
 
-![TensorFlow](https://img.shields.io/badge/-TensorFlow-05122A?style=flat&logo=tensorflow)&nbsp;![PyTorch](https://img.shields.io/badge/-PyTorch-05122A?style=flat&logo=pytorch)&nbsp;![scikit-learn](https://img.shields.io/badge/-scikit-learn-05122A?style=flat&logo=scikitlearn)&nbsp;![Transformers](https://img.shields.io/badge/-Transformers-05122A?style=flat&logo=huggingface)&nbsp;![OpenCV](https://img.shields.io/badge/-OpenCV-05122A?style=flat&logo=opencv)&nbsp;![YOLO](https://img.shields.io/badge/-YOLO-05122A?style=flat&logo=ultralytics)&nbsp;![CNN](https://img.shields.io/badge/-CNN-05122A?style=flat)&nbsp;![SMOTE](https://img.shields.io/badge/-SMOTE-05122A?style=flat)&nbsp;
+![TensorFlow](https://img.shields.io/badge/-TensorFlow-05122A?style=flat&logo=tensorflow)&nbsp;![PyTorch](https://img.shields.io/badge/-PyTorch-05122A?style=flat&logo=pytorch)&nbsp;![scikit-learn](https://img.shields.io/badge/-scikit--learn-05122A?style=flat&logo=scikitlearn)&nbsp;![Transformers](https://img.shields.io/badge/-Transformers-05122A?style=flat&logo=huggingface)&nbsp;![OpenCV](https://img.shields.io/badge/-OpenCV-05122A?style=flat&logo=opencv)&nbsp;![YOLO](https://img.shields.io/badge/-YOLO-05122A?style=flat&logo=ultralytics)&nbsp;![CNN](https://img.shields.io/badge/-CNN-05122A?style=flat)&nbsp;![SMOTE](https://img.shields.io/badge/-SMOTE-05122A?style=flat)&nbsp;
 
 **LLMs and GenAI**
 
