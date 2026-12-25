@@ -35,36 +35,29 @@ B.Sc. in Computer Science and Artificial Intelligence, Helwan University (2025).
 
 ## Tech stack
 
-**Machine learning and AI**
+**Programming**
 
-![Python](https://img.shields.io/badge/-Python-05122A?style=flat&logo=python)&nbsp;
-![TensorFlow](https://img.shields.io/badge/-TensorFlow-05122A?style=flat&logo=tensorflow)&nbsp;
-![HuggingFace](https://img.shields.io/badge/-HuggingFace-05122A?style=flat&logo=huggingface)&nbsp;
-![OpenAI](https://img.shields.io/badge/-OpenAI-05122A?style=flat&logo=openai)&nbsp;
-![LangChain](https://img.shields.io/badge/-LangChain-05122A?style=flat&logo=langchain)&nbsp;
-![LangGraph](https://img.shields.io/badge/-LangGraph-05122A?style=flat&logo=langgraph)&nbsp;
-![OpenCV](https://img.shields.io/badge/-OpenCV-05122A?style=flat&logo=opencv)&nbsp;
-![scikit-learn](https://img.shields.io/badge/-scikit--learn-05122A?style=flat&logo=scikit-learn)&nbsp;
-![Pandas](https://img.shields.io/badge/-Pandas-05122A?style=flat&logo=pandas)&nbsp;
-![NumPy](https://img.shields.io/badge/-NumPy-05122A?style=flat&logo=numpy)&nbsp;
+![Python](https://img.shields.io/badge/-Python-05122A?style=flat&logo=python)&nbsp;![C/C++](https://img.shields.io/badge/-C%2FC%2B%2B-05122A?style=flat&logo=cplusplus)&nbsp;![SQL](https://img.shields.io/badge/-SQL-05122A?style=flat)&nbsp;![JavaScript](https://img.shields.io/badge/-JavaScript-05122A?style=flat&logo=javascript)&nbsp;
 
-**Backend, data and deployment**
+**AI and machine learning**
 
-![FastAPI](https://img.shields.io/badge/-FastAPI-05122A?style=flat&logo=fastapi)&nbsp;
-![Docker](https://img.shields.io/badge/-Docker-05122A?style=flat&logo=docker)&nbsp;
-![Qdrant](https://img.shields.io/badge/-Qdrant-05122A?style=flat&logo=qdrant)&nbsp;
-![SQL](https://img.shields.io/badge/-SQL-05122A?style=flat&logo=postgresql)&nbsp;
-![React](https://img.shields.io/badge/-React-05122A?style=flat&logo=react)&nbsp;
-![Laravel](https://img.shields.io/badge/-Laravel-05122A?style=flat&logo=laravel)&nbsp;
+![TensorFlow](https://img.shields.io/badge/-TensorFlow-05122A?style=flat&logo=tensorflow)&nbsp;![PyTorch](https://img.shields.io/badge/-PyTorch-05122A?style=flat&logo=pytorch)&nbsp;![scikit-learn](https://img.shields.io/badge/-scikit-learn-05122A?style=flat&logo=scikit-learn)&nbsp;![Transformers](https://img.shields.io/badge/-Transformers-05122A?style=flat&logo=huggingface)&nbsp;![OpenCV](https://img.shields.io/badge/-OpenCV-05122A?style=flat&logo=opencv)&nbsp;![YOLO](https://img.shields.io/badge/-YOLO-05122A?style=flat&logo=ultralytics)&nbsp;![CNN](https://img.shields.io/badge/-CNN-05122A?style=flat)&nbsp;![SMOTE](https://img.shields.io/badge/-SMOTE-05122A?style=flat)&nbsp;
 
-**Tools**
+**LLMs and GenAI**
 
-![Git](https://img.shields.io/badge/-Git-05122A?style=flat&logo=git)&nbsp;
-![GitHub](https://img.shields.io/badge/-GitHub-05122A?style=flat&logo=github)&nbsp;
-![VS Code](https://img.shields.io/badge/-VS%20Code-05122A?style=flat&logo=visual-studio-code)&nbsp;
-![Jupyter](https://img.shields.io/badge/-Jupyter-05122A?style=flat&logo=jupyter)&nbsp;
-![Gradio](https://img.shields.io/badge/-Gradio-05122A?style=flat&logo=gradio)&nbsp;
-![Streamlit](https://img.shields.io/badge/-Streamlit-05122A?style=flat&logo=streamlit)&nbsp;
+![RAG](https://img.shields.io/badge/-RAG-05122A?style=flat)&nbsp;![LangGraph](https://img.shields.io/badge/-LangGraph-05122A?style=flat&logo=langgraph)&nbsp;![LangChain](https://img.shields.io/badge/-LangChain-05122A?style=flat&logo=langchain)&nbsp;![LlamaIndex](https://img.shields.io/badge/-LlamaIndex-05122A?style=flat&logo=llamaindex)&nbsp;![OpenAI API](https://img.shields.io/badge/-OpenAI%20API-05122A?style=flat&logo=openai)&nbsp;![Gemini API](https://img.shields.io/badge/-Gemini%20API-05122A?style=flat&logo=googlegemini)&nbsp;![AI Agents](https://img.shields.io/badge/-AI%20Agents-05122A?style=flat)&nbsp;![LoRA](https://img.shields.io/badge/-LoRA-05122A?style=flat)&nbsp;
+
+**NLP**
+
+![Hugging Face](https://img.shields.io/badge/-Hugging%20Face-05122A?style=flat&logo=huggingface)&nbsp;![spaCy](https://img.shields.io/badge/-spaCy-05122A?style=flat&logo=spacy)&nbsp;![BERT](https://img.shields.io/badge/-BERT-05122A?style=flat)&nbsp;![Word2Vec](https://img.shields.io/badge/-Word2Vec-05122A?style=flat)&nbsp;
+
+**Backend and data**
+
+![FastAPI](https://img.shields.io/badge/-FastAPI-05122A?style=flat&logo=fastapi)&nbsp;![Flask](https://img.shields.io/badge/-Flask-05122A?style=flat&logo=flask)&nbsp;![Django](https://img.shields.io/badge/-Django-05122A?style=flat&logo=django)&nbsp;![Streamlit](https://img.shields.io/badge/-Streamlit-05122A?style=flat&logo=streamlit)&nbsp;![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-05122A?style=flat&logo=postgresql)&nbsp;![SQLite](https://img.shields.io/badge/-SQLite-05122A?style=flat&logo=sqlite)&nbsp;
+
+**Cloud and MLOps**
+
+![Docker](https://img.shields.io/badge/-Docker-05122A?style=flat&logo=docker)&nbsp;![AWS](https://img.shields.io/badge/-AWS-05122A?style=flat&logo=amazonwebservices)&nbsp;![Azure](https://img.shields.io/badge/-Azure-05122A?style=flat&logo=microsoftazure)&nbsp;![MLflow](https://img.shields.io/badge/-MLflow-05122A?style=flat&logo=mlflow)&nbsp;![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-05122A?style=flat&logo=githubactions)&nbsp;![CI/CD](https://img.shields.io/badge/-CI%2FCD-05122A?style=flat)&nbsp;
 
 ## Selected work
 
